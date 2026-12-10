@@ -1,0 +1,34 @@
+name: Docs Link Check
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  verify-links:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check all relative markdown links exist
+        run: |
+          python3 - <<'PY'
+          import re, sys
+          from pathlib import Path
+
+          root = Path(".").resolve()
+          errors = []
+          for md in sorted(root.rglob("*.md")):
+              txt = md.read_text(encoding="utf-8")
+              for target in re.findall(r"\[[^\]]+\]\(([^)]+)\)", txt):
+                  if target.startswith(("http://", "https://", "mailto:", "#")):
+                      continue
+                  rel = target.split("#", 1)[0]
+                  resolved = (md.parent / rel).resolve()
+                  if not resolved.exists():
+                      errors.append(f"{md.relative_to(root)} -> missing link {target}")
+          if errors:
+              print("\n".join(errors), file=sys.stderr)
+              raise SystemExit(1)
+          print("All markdown relative links verified.")
+          PY

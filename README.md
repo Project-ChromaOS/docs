@@ -1,4 +1,11 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Project-ChromaOS/.github/main/profile/logo.png" width="112" alt="Project ChromaOS" />
+</p>
+
 # Project ChromaOS Documentation
+
+[![Docs Link Check](https://github.com/Project-ChromaOS/docs/actions/workflows/ci.yml/badge.svg)](https://github.com/Project-ChromaOS/docs/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 [English](README.md) | [简体中文](zh-CN/README.md)
 

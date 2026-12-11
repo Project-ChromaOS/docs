@@ -34,3 +34,7 @@ flowchart LR
 | [04 — Containers & ARC++](04-containers-and-arc.md) | `cros-container` (`pivot_root` + `xwayland-run`) and Android 13 mainline adaptation |
 | [05 — Troubleshooting](05-troubleshooting.md) | Common bring-up failures, DRM/touch/Wi-Fi/suspend checklists, and `verify-image.py` |
 | [简体中文移植手册](zh-CN/README.md) | 完整的中文架构说明、新设备移植流程与排查指南 |
+
+## Community
+
+- **QQ Group (交流群)**: `1092274657`

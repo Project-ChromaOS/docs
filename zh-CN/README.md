@@ -19,7 +19,7 @@
 ## 文档目录
 
 - [完整新设备移植指南](porting-guide.md) — 从 `new-board` 脚手架、内核配置、固件分层到构建验证的完整流程
-- 英文详版分章文档：[架构设计](../01-architecture.md) · [新设备移植](../02-new-device-porting.md) · [UEFI 与启动模式](../03-uefi-and-boot-modes.md) · [Linux 与 ARC++ 容器](../04-containers-and-arc.md) · [常见故障排查](../05-troubleshooting.md)
+- 英文详版分章文档：[架构设计](../01-architecture.md) · [新设备移植](../02-new-device-porting.md) · [UEFI 与启动模式](../03-uefi-and-boot-modes.md) · [Linux 与 ARC++ 容器](../04-containers-and-arc.md) · [常见故障排查](../05-troubleshooting.md) · [ChromebookOS (Android 17 Desktop)](../06-chromebookos-android-desktop.md)
 
 ## 社区交流
 

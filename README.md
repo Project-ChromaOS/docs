@@ -5,7 +5,7 @@
 # Project ChromaOS Documentation
 
 [![Docs Link Check](https://github.com/Project-ChromaOS/docs/actions/workflows/ci.yml/badge.svg)](https://github.com/Project-ChromaOS/docs/actions/workflows/ci.yml)
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 
 [English](README.md) | [简体中文](zh-CN/README.md)
 

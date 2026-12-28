@@ -10,7 +10,7 @@ Instead of recompiling ChromiumOS/FydeOS from full source for each board, **Proj
 | Kernel | [`linux-chromaos`](https://github.com/Project-ChromaOS/linux-chromaos) | Near-mainline kernel sources, DTS files, layered `.config` fragments, `scripts/package-chroma.sh` |
 | UEFI Bootloader | [`UEFI-ChromaOS`](https://github.com/Project-ChromaOS/UEFI-ChromaOS) | `Mu-Silicium` + `boot.img` key `selector` + **Visor** boot manager |
 | Linux Container | [`cros-container`](https://github.com/Project-ChromaOS/cros-container) | Native namespace Debian 13 container daemon replacing `crosvm` / KVM |
-| Board Package | `device-<vendor>-<codename>` | Declarative `device.yaml`, kernel `Image`/DTB/modules, UCM2 audio, Upstart helpers |
+| Board Package | `device_<vendor>/<codename>` | Per-vendor repo with declarative `device.yaml`, kernel `Image`/DTB/modules, UCM2 audio, Upstart helpers |
 
 ## Boot Sequence (Loopback Dual-Boot Example)
 

@@ -18,18 +18,18 @@
 ```
 
 该命令会同时生成：
-1. `device-<vendor>-<codename>/`（包含 `device.yaml`、`flash.sh` 与标准叠加目录）
+1. `device_<vendor>/<codename>/`（包含 `device.yaml`、`flash.sh` 与标准叠加目录）
 2. `build/boards/<vendor>-<codename>.yaml`（统一构建配方）
 
 ---
 
 ## 二、内核适配与关键配置（`linux-chromaos`）
 
-使用 `linux-chromaos` 中的 `scripts/package-chroma.sh` 可合并多个 Kconfig fragment 并将 `Image`、目标 `.dtb` 与 `modules.tar.zst` 直接打包进 `device-*/kernel/`：
+使用 `linux-chromaos` 中的 `scripts/package-chroma.sh` 可合并多个 Kconfig fragment 并将 `Image`、目标 `.dtb` 与 `modules.tar.zst` 直接打包进 `device_<vendor>/<codename>/kernel/`：
 
 ```bash
 bash scripts/package-chroma.sh \
-  --device-dir ../device-<vendor>-<codename> \
+  --device-dir ../device_<vendor>/<codename> \
   --dtb qcom/<board>.dtb \
   --configs "sm8750-desktop.config <board>.config"
 ```

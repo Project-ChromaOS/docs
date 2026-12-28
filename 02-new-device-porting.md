@@ -16,7 +16,7 @@ From a workspace containing `build/`, `ChromaOS/`, and `firmware/`:
 ```
 
 This creates both:
-- `device-<vendor>-<codename>/` (with `device.yaml`, `README.md`, `flash.sh`, and standard subdirs)
+- `device_<vendor>/<codename>/` (with `device.yaml`, `README.md`, `flash.sh`, and standard subdirs)
 - `build/boards/<vendor>-<codename>.yaml`
 
 ## 2. Kernel Requirements (`linux-chromaos`)
@@ -38,7 +38,7 @@ Package outputs directly into your device repo:
 
 ```bash
 bash scripts/package-chroma.sh \
-  --device-dir ../device-<vendor>-<codename> \
+  --device-dir ../device_<vendor>/<codename> \
   --dtb qcom/<board>.dtb \
   --configs "sm8750-desktop.config <board>.config"
 ```

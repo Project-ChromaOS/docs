@@ -14,7 +14,8 @@
 | [`linux-chromaos`](https://github.com/Project-ChromaOS/linux-chromaos) | 近主线 Linux 内核源码树、DTS、分层 Kconfig fragment 与打包脚本 |
 | [`UEFI-ChromaOS`](https://github.com/Project-ChromaOS/UEFI-ChromaOS) | `Mu-Silicium` + `boot.img` 按键 `selector` + **Visor** 启动管理器 |
 | [`cros-container`](https://github.com/Project-ChromaOS/cros-container) | 基于 Linux 命名空间的原生 Debian 13 容器守护进程（替代 `crosvm` / KVM） |
-| [`device-xiaomi-piano`](https://github.com/Project-ChromaOS/device-xiaomi-piano) | 小米平板 8 Pro（`piano` / SM8750）官方参考适配包 |
+| [`device_xiaomi`](https://github.com/Project-ChromaOS/device_xiaomi) | 小米设备树集合仓库 — 含小米平板 8 Pro（`piano/` / SM8750）官方参考适配包 |
+| [`device_samsung`](https://github.com/Project-ChromaOS/device_samsung) | 三星设备树集合仓库（按 `<codename>/` 目录提交，欢迎 `gts7fewifi/` 等社区 PR） |
 
 ## 文档目录
 

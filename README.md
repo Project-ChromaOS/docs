@@ -18,7 +18,7 @@ flowchart LR
   Build["build (compile.sh)"] --> Kernel["linux-chromaos (Image + DTB + modules)"]
   Build --> UEFI["UEFI-ChromaOS (Mu-Silicium + Visor)"]
   Build --> FW["firmware (common/wlan/soc/board)"]
-  Build --> Dev["device-<vendor>-<codename> (device.yaml + overlays)"]
+  Build --> Dev["device_<vendor>/<codename> (device.yaml + overlays)"]
   Build --> Core["ChromaOS (initramfs + patchers + soc/)"]
   Core --> CC["cros-container (native Debian 13 container)"]
   Core --> Out["Flashable Release (esp/ + fydeos.img / chroma-*.img)"]
